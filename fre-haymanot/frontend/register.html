@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="am" class="nojs">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ፍሬ ሀይማኖት ሰንበት ት/ቤት</title>
+<meta name="description" content="FRE HAYMANOT Sunday School – Ethiopian Orthodox Tewahedo Church / ፍሬ ሀይማኖት ሰንበት ት/ቤት">
+<meta name="theme-color" content="#0a1f3d">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Noto+Sans+Ethiopic:wght@400;500;600;700&amp;family=Noto+Serif+Ethiopic:wght@600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.remove('nojs')</script>
+</head>
+<body data-page="register">
+<div id="site-header"></div>
+<noscript><p style="padding:1rem;text-align:center;background:#fff3d6">JavaScript is required / ይህ ድረ ገጽ JavaScript ያስፈልገዋል።</p></noscript>
+<main id="main">
+<section class="page-hero">
+  <div class="container">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html" data-i18n="common.home"></a><span>/</span><b data-i18n="nav.register"></b></nav>
+    <h1 data-i18n="register.title"></h1>
+    <p data-i18n="register.lead"></p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="form-card reveal">
+      <div id="form-status" class="status" role="status" aria-live="polite"><span id="form-status-icon" aria-hidden="true"></span><span id="form-status-text"></span></div>
+      <p style="color:var(--muted);margin-bottom:1.4rem"><span class="req">*</span> <span data-i18n="register.required"></span></p>
+      <form id="reg-form" novalidate autocomplete="on">
+        <div class="form-grid">
+          <div class="field full">
+            <label for="fullName"><span data-i18n="reg.fullName"></span><span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="fullName" name="fullName" autocomplete="name" maxlength="100" required aria-describedby="err-fullName">
+            <p class="error" id="err-fullName" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="phone"><span data-i18n="reg.phone"></span><span class="req" aria-hidden="true">*</span></label>
+            <input type="tel" id="phone" name="phone" autocomplete="tel" inputmode="tel" maxlength="20" required aria-describedby="hint-phone err-phone">
+            <p class="hint" id="hint-phone" data-i18n="reg.phone.hint"></p>
+            <p class="error" id="err-phone" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="email"><span data-i18n="reg.email"></span><span class="opt" data-i18n="reg.optional"></span></label>
+            <input type="email" id="email" name="email" autocomplete="email" inputmode="email" maxlength="120" aria-describedby="err-email">
+            <p class="error" id="err-email" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="gender"><span data-i18n="reg.gender"></span><span class="opt" data-i18n="reg.optional"></span></label>
+            <select id="gender" name="gender">
+              <option value="" data-i18n="reg.select"></option>
+              <option value="male" data-i18n="reg.male"></option>
+              <option value="female" data-i18n="reg.female"></option>
+            </select>
+            <p class="error" id="err-gender"></p>
+          </div>
+          <div class="field">
+            <label for="ageGroup"><span data-i18n="reg.age"></span><span class="req" aria-hidden="true">*</span></label>
+            <select id="ageGroup" name="ageGroup" required aria-describedby="err-ageGroup">
+              <option value="" data-i18n="reg.select"></option>
+              <option value="child" data-i18n="reg.age.child"></option>
+              <option value="teen" data-i18n="reg.age.teen"></option>
+              <option value="youth" data-i18n="reg.age.youth"></option>
+              <option value="adult" data-i18n="reg.age.adult"></option>
+            </select>
+            <p class="error" id="err-ageGroup" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="church"><span data-i18n="reg.church"></span><span class="req" aria-hidden="true">*</span></label>
+            <input type="text" id="church" name="church" maxlength="120" required aria-describedby="err-church">
+            <p class="error" id="err-church" role="alert"></p>
+          </div>
+          <div class="field">
+            <label for="department"><span data-i18n="reg.dept"></span><span class="req" aria-hidden="true">*</span></label>
+            <select id="department" name="department" required aria-describedby="err-department"></select>
+            <p class="error" id="err-department" role="alert"></p>
+          </div>
+          <div class="field full">
+            <label for="address"><span data-i18n="reg.address"></span><span class="opt" data-i18n="reg.optional"></span></label>
+            <input type="text" id="address" name="address" autocomplete="street-address" maxlength="200">
+            <p class="error" id="err-address"></p>
+          </div>
+          <div class="field full">
+            <label for="reason"><span data-i18n="reg.reason"></span><span class="req" aria-hidden="true">*</span></label>
+            <textarea id="reason" name="reason" maxlength="500" required aria-describedby="hint-reason err-reason"></textarea>
+            <p class="hint" id="hint-reason" data-i18n="reg.reason.hint"></p>
+            <p class="error" id="err-reason" role="alert"></p>
+          </div>
+          <div class="field full">
+            <div class="check">
+              <input type="checkbox" id="consent" name="consent" required aria-describedby="err-consent">
+              <label for="consent"><span data-i18n="reg.consent"></span><span class="req" aria-hidden="true">*</span></label>
+            </div>
+            <p class="error" id="err-consent" role="alert"></p>
+          </div>
+          <div class="hp" aria-hidden="true">
+            <label for="website">Website</label>
+            <input type="text" id="website" name="website" tabindex="-1" autocomplete="off">
+          </div>
+          <div class="full">
+            <button type="submit" id="submit-btn" class="btn btn-gold" style="width:100%">
+              <span class="spinner" aria-hidden="true"></span><span id="submit-label" data-i18n="reg.submit"></span>
+            </button>
+            <p class="privacy-line"><span data-icon="lock"></span><span data-i18n="reg.privacy"></span></p>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<script src="js/config.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/content.js"></script>
+<script src="js/layout.js"></script>
+<script src="js/pages.js"></script>
+<script src="js/register.js"></script>
+</body>
+</html>
